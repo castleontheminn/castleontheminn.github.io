@@ -202,3 +202,14 @@ thead th{font-weight:400;color:var(--soft);border-bottom:1px solid var(--ink);wh
 .slides li{padding:12px 0;border-top:1px solid var(--rule);font:16px/1.5 var(--sans)}
 .slides li:first-child{border-top:0;padding-top:3px}
 .slides span{display:block;font-size:14px;color:var(--soft)}
+/* home header: asymmetric tint with fine grain, down to the end of the introduction */
+.home .open{position:relative;padding-bottom:64px}
+.home .knobs{margin-top:56px}
+.home .open::before,.home .open::after{content:"";position:absolute;z-index:-1;top:-56px;bottom:0;left:50%;width:100vw;transform:translateX(-50%);pointer-events:none}
+.home .open::before{background:
+  radial-gradient(58% 105% at 101% -8%,rgba(61,90,115,.60),rgba(61,90,115,0) 100%),
+  radial-gradient(34% 80% at 72% 112%,rgba(176,138,84,.36),rgba(176,138,84,0) 100%),
+  radial-gradient(46% 90% at -6% 104%,rgba(61,90,115,.20),rgba(61,90,115,0) 100%),#f5f6f6}
+.home .open::after{background:url(assets/bg/grain.png) 0 0/256px;-webkit-mask-image:linear-gradient(252deg,#000 8%,rgba(0,0,0,.25) 70%);mask-image:linear-gradient(252deg,#000 8%,rgba(0,0,0,.25) 70%)}
+.home .top [aria-current],.home .open a{color:var(--ink)}
+@media print{.home .open::before,.home .open::after{display:none}}
