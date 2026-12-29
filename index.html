@@ -103,7 +103,7 @@
 </section>
 </main>
 
-<footer><span>Seongmin Kim, Department of Applied Physics, Kyung Hee University</span><span><a href="profile.html">Profile</a></span></footer>
+<footer><span>Seongmin Kim, Department of Applied Physics, Kyung Hee University</span><span><a href="profile.html">Profile</a><a class="up" href="#top" aria-label="Back to top"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 14V2.5M3 7.5l5-5 5 5"/></svg></a></span></footer>
 </div>
 <script>
 {
@@ -123,7 +123,7 @@ K.forEach(([,t],i)=>t.forEach(j=>{const p=document.createElementNS("http://www.w
 // temperature: only the beginnings of its lines, fading out before they reach a condition
 const NS="http://www.w3.org/2000/svg",fade=document.createElementNS(NS,"linearGradient"),stubs=[];
 fade.id="fade";fade.setAttribute("gradientUnits","userSpaceOnUse");
-[[0,1],[.45,.9],[1,0]].forEach(([o,a])=>{const e=document.createElementNS(NS,"stop");e.setAttribute("offset",o);e.setAttribute("stop-color","#b08a54");e.setAttribute("stop-opacity",a);fade.append(e)});
+[[0,1],[.45,.9],[1,0]].forEach(([o,a])=>{const e=document.createElementNS(NS,"stop");e.setAttribute("offset",o);e.setAttribute("stop-color","#4f7fa8");e.setAttribute("stop-opacity",a);fade.append(e)});
 svg.append(fade);
 C.forEach((_,j)=>{const p=document.createElementNS(NS,"path");p.setAttribute("class","stub");svg.append(p);stubs.push([p,K.length-1,j])});
 function draw(){
