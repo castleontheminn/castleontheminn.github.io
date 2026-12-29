@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Seongmin Kim</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Seongmin Kim, undergraduate in Applied Physics at Kyung Hee University. Dispersion and phase-matching design in nonlinear optics.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+<header class="top">
+  <a class="name" href="index.html">Seongmin Kim</a>
+  <nav aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="#research">Research</a><a href="profile.html">Profile</a></nav>
+</header>
+
+<main id="main">
+<div class="open">
+  <h1>How many requirements can a single nonlinear device satisfy at once?</h1>
+  <div class="who">
+    <p>I am Seongmin Kim, an undergraduate in Applied Physics at Kyung Hee University, working with Prof. Kwang Jo Lee in the <a href="https://nopd.khu.ac.kr/home">NOPD Lab</a>. My research goal is to design nonlinear processes by engineering dispersion and phase matching so they occur exactly where needed.</p>
+    <ul class="links">
+      <li><a href="assets/Seongmin-Kim-CV.pdf">CV (PDF)</a></li>
+      <li><a href="mailto:lilboat000@khu.ac.kr">lilboat000@khu.ac.kr</a></li>
+      <li><a href="https://www.linkedin.com/in/castleontheminn/">LinkedIn</a></li>
+    </ul>
+  </div>
+</div>
+
+<figure class="knobs">
+  <div class="board" id="board">
+    <svg aria-hidden="true"></svg>
+    <div class="left"><h3>What I can turn</h3><ul id="k"></ul></div>
+    <div class="right"><h3>What it is tied to</h3><ul id="c"></ul></div>
+  </div>
+  <p class="say" id="say" aria-live="polite"></p>
+  <figcaption><b>Fig. 1. Tied knobs.</b> Select a knob to see every condition it moves at once. I believe the key lies not in the number of parameters we can tune but in how tightly and in what manner each one is tied to the conditions it affects.</figcaption>
+</figure>
+
+<section class="story">
+  <h2>In a bulk crystal, more knobs still leave the dispersion fixed</h2>
+  <div class="cols">
+    <p>I progressed from spontaneous parametric down-conversion in BBO, phase-matched with a single angle knob, to mid-infrared second-harmonic and sum-frequency generation in biaxial crystals, phase-matched with two angle knobs.</p>
+    <p>As the number of knobs grew, the design space widened. However, some requirements remained unattainable under any combination of angle, polarization, and wavelength, as long as the crystal fixed the dispersion. <a href="biaxial.html">More on biaxial crystals</a></p>
+  </div>
+  <figure class="wide">
+    <div class="scroller"><img src="assets/loci.png" width="1698" height="495" alt="Four quarter-circle maps of propagation direction, one per crystal. In each, the directions that satisfy phase matching form two thin curves, shaded by effective nonlinearity."></div>
+    <figcaption><b>Fig. 2. Phase matching survives only along thin curves.</b> Directions in which four biaxial crystals phase-match a 1940 nm pump with 7.65 µm light to give 1547.5 nm. The polar angle <i>θ</i> runs outward and the azimuth <i>φ</i> runs around. Darker means a larger effective nonlinearity, and circles mark the maximum on each curve. Calculation.</figcaption>
+  </figure>
+</section>
+
+<section class="story">
+  <h2>In a waveguide I can design the dispersion, but the knobs are tied</h2>
+  <div class="pair">
+    <div>
+      <p>I investigated what sets the minimum pulse energy required for on-chip <i>f</i>–2<i>f</i> self-referencing in lithium niobate. This energy was larger than the Kerr effect alone would predict.</p>
+      <p>I attributed this excess to a cascaded term, through which the phase-mismatched second harmonic counteracts the Kerr effect, since removing only this term from my simulation lowered the energy.</p>
+      <p>By adopting periodic poling, I flipped the sign of the phase mismatch, and the cascaded term then reinforced the Kerr effect. However, beyond a certain period, little energy reached the dispersive wave needed for self-referencing. A single poling period, it turned out, was also a tied knob.</p>
+      <p>I am now studying the waveguide’s tolerance to fabrication errors introduced by periodic poling.</p>
+      <p><a href="tfln.html">See what each poling period does</a></p>
+    </div>
+    <figure>
+      <img src="assets/pulse.png" width="1353" height="815" alt="Two maps of pulse power against time and distance along a 5 mm chip. With the cascaded term the pulse barely sharpens by the end. With the term removed it compresses to a narrow, intense peak near 4.5 mm.">
+      <figcaption><b>Fig. 3. One term decides whether the pulse compresses.</b> The same 107 pJ pulse travelling up a 5 mm lithium niobate waveguide, with the full model (left) and with the second harmonic’s back-action on the pump removed (right). Simulation. With the physical <i>χ</i><sup>(2)</sup>, my model does not yet reproduce the published device it is based on.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="story">
+  <h2>In the lab, a mismatch shows what the model left out</h2>
+  <div class="pair">
+    <div>
+      <p>At the Korea Institute of Science and Technology (KIST), under Dr. Hyang-Tag Lim, I built a multi-plane light conversion setup that converts a beam’s spatial mode via three phase masks. The experiment repeatedly failed to behave as the model predicted.</p>
+      <p>Investigating the discrepancies revealed that, to fit three reflections onto one spatial light modulator (SLM), each mask had to shrink below the resolution it needed. To fix this, I moved one mask onto a second SLM, which was already used to generate the input beam. This let all three masks achieve the required resolution, thereby making the alignment more robust.</p>
+      <p>Tracing each mismatch back to its cause was so fulfilling that it convinced me to become a researcher.</p>
+      <p><a href="mplc.html">More on the KIST setup</a></p>
+    </div>
+    <figure>
+      <div class="bench">
+        <img src="assets/setup.jpg" width="1714" height="1286" alt="Optical table with three spatial light modulators labelled A, B and C and the beam path traced in red between them.">
+        <svg viewBox="0 0 1714 1284" aria-hidden="true">
+          <polyline points="668,222 785,258 550,303 900,405"/><polyline points="938,392 955,355 1360,482 1228,460 1358,492 1228,474 1355,494 1285,488 800,494 1380,668 1182,618 1380,664 1182,630 1378,671 1298,664 535,570 1205,815 235,657 1045,985"/>
+          <text x="1392" y="440">A</text><text x="1400" y="640">B</text><text x="470" y="535">C</text>
+        </svg>
+      </div>
+      <figcaption><b>Fig. 4. The setup I built at KIST.</b> SLM A generates the input mode and carries the first phase mask, B carries the other two, and C turns the beam back into a Gaussian so that it couples into a single-mode fiber. The 808 nm beam path is drawn in red.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="list" id="research">
+  <h2>Research</h2>
+  <div class="group">
+    <h3>Ongoing</h3>
+    <div class="row"><div>Oct 2026 – present<br>NOPD Lab, Kyung Hee</div><div><h3><a href="tfln.html">Dispersion and phase-matching design in thin-film lithium niobate waveguides</a></h3><p>Undergraduate capstone project. What sets the minimum pulse energy for on-chip <i>f</i>–2<i>f</i> self-referencing, and can periodic poling lower it?</p></div></div>
+    <div class="row"><div>Oct 2026 – Feb 2027<br>NOPD Lab, Kyung Hee</div><div><h3>Multicore-fiber optical interface for AI data centers</h3><p>National R&amp;D project. Splicing and packaging multicore fibers for a space-division-multiplexing interface.</p></div></div>
+  </div>
+  <div class="group">
+    <h3>Completed</h3>
+    <div class="row"><div>Sep – Oct 2026<br>NOPD Lab, Kyung Hee</div><div><h3><a href="biaxial.html">Mid-infrared sum-frequency upconversion into the telecom C-band</a></h3><p>Phase matching in LiInS<sub>2</sub>, LiInSe<sub>2</sub>, LiGaS<sub>2</sub> and LiGaSe<sub>2</sub>. Manuscript in preparation.</p></div></div>
+    <div class="row"><div>Sep 2026<br>NOPD Lab, Kyung Hee</div><div><h3><a href="biaxial.html#shg">Broadband second-harmonic generation in biaxial crystals</a></h3><p>Reproduced a published phase-matching analysis and corrected how it treats the polarization angle that sets the effective nonlinearity.</p></div></div>
+    <div class="row"><div>Jun – Aug 2026<br>KIST</div><div><h3><a href="mplc.html">Multi-plane light conversion with spatial light modulators</a></h3><p>Built and aligned a three-bounce setup at 808 nm. Advisor: Dr.&nbsp;Hyang-Tag&nbsp;Lim.</p></div></div>
+    <div class="row"><div>Feb – Apr 2026<br>NOPD Lab, Kyung Hee</div><div><h3>Quantum optics experiments with a BBO photon-pair source</h3><p>Heralded single photons in a Michelson interferometer: quantum eraser, Grangier–Roger–Aspect, Hanbury Brown–Twiss, and the Deutsch–Jozsa algorithm. Manuscript in preparation.</p></div></div>
+  </div>
+</section>
+</main>
+
+<footer><span>Seongmin Kim, Department of Applied Physics, Kyung Hee University</span><span><a href="profile.html">Profile</a></span></footer>
+</div>
+<script>
+{
+const K=[
+ ["Crystal angle",[0,1],"Turning the crystal sets the phase matching and the strength of the conversion together. The dispersion stays whatever the crystal gives."],
+ ["Waveguide cross-section",[0,2,3,4],"The cross-section sets the dispersion, and with it the phase matching and the wavelength of the dispersive wave. Tight confinement also makes the Kerr effect strong enough to use."],
+ ["Pulse energy",[3,4],"More energy strengthens the Kerr effect and compresses the pulse sooner, which feeds the dispersive wave. It is also the cost I want to bring down."],
+ ["Poling period",[0,1,3,4],"Poling flips the sign of the phase mismatch, so the cascaded term helps the Kerr effect. Past a certain period, little energy reaches the dispersive wave."]];
+const C=["Phase matching","Conversion strength","Dispersion","Kerr compression","Dispersive wave"];
+const $=i=>document.getElementById(i),b=$("board"),svg=b.querySelector("svg");
+let cur=3;
+K.forEach(([n],i)=>{const l=document.createElement("li"),t=document.createElement("button");t.type="button";const s=document.createElement("span");s.textContent=n;t.append(s);t.onclick=()=>{cur=i;paint()};l.append(t);$("k").append(l)});
+C.forEach(n=>{const l=document.createElement("li");l.textContent=n;$("c").append(l)});
+const lines=[];
+K.forEach(([,t],i)=>t.forEach(j=>{const p=document.createElementNS("http://www.w3.org/2000/svg","path");svg.append(p);lines.push([p,i,j])}));
+function draw(){
+  const o=b.getBoundingClientRect(),L=[...$("k").children],R=[...$("c").children];
+  for(const[p,i,j]of lines){
+    const a=L[i].querySelector("span").getBoundingClientRect(),c=R[j].getBoundingClientRect(),n=K[i][1],q=(n.indexOf(j)-(n.length-1)/2)*4;
+    const x1=a.right-o.left+12,y1=a.top+a.height/2-o.top+q,x2=c.left-o.left+4,y2=c.top+c.height/2-o.top,m=(x2-x1)*.5;
+    p.setAttribute("d",`M${x1} ${y1}C${x1+m} ${y1} ${x2-m} ${y2} ${x2} ${y2}`);
+  }
+}
+function paint(){
+  [...$("k").children].forEach((l,i)=>l.firstChild.setAttribute("aria-pressed",i===cur));
+  [...$("c").children].forEach((l,j)=>l.classList.toggle("on",K[cur][1].includes(j)));
+  for(const[p,i]of lines){p.classList.toggle("on",i===cur);if(i===cur)svg.append(p)}
+  $("say").textContent=K[cur][2];
+}
+paint();draw();
+const ro=new ResizeObserver(draw);ro.observe(b);document.fonts?.ready.then(draw);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Multi-plane light conversion at KIST | Seongmin Kim</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Building a multi-plane light conversion setup with spatial light modulators at KIST.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+<header class="top">
+  <a class="name" href="index.html">Seongmin Kim</a>
+  <nav aria-label="Main"><a href="index.html">Home</a><a href="index.html#research" aria-current="true">Research</a><a href="profile.html">Profile</a></nav>
+</header>
+<main id="main" class="study">
+<div class="lead">
+  <h1>Multi-plane light conversion with spatial light modulators at 808 nm</h1>
+  <p class="meta">Summer internship, June to August 2026<br>Korea Institute of Science and Technology (KIST). Advisor: Dr. Hyang-Tag Lim</p>
+</div>
+<section class="sec"><h2>Question</h2><div>
+  <p class="big">How do you fit a three-plane mode converter onto the equipment you actually have?</p>
+  <p>Multi-plane light conversion (MPLC) performs an arbitrary unitary transformation on the transverse spatial modes of light by alternating programmable phase modulation with free-space propagation. My aim was to implement and extend published approaches on real hardware, not just to study them.</p>
+</div></section>
+<figure class="full">
+      <div class="bench">
+        <img src="assets/setup.jpg" width="1714" height="1286" alt="Optical table with three spatial light modulators labelled A, B and C and the beam path traced in red between them.">
+        <svg viewBox="0 0 1714 1284" aria-hidden="true">
+          <polyline points="668,222 785,258 550,303 900,405"/><polyline points="938,392 955,355 1360,482 1228,460 1358,492 1228,474 1355,494 1285,488 800,494 1380,668 1182,618 1380,664 1182,630 1378,671 1298,664 535,570 1205,815 235,657 1045,985"/>
+          <text x="1392" y="440">A</text><text x="1400" y="640">B</text><text x="470" y="535">C</text>
+        </svg>
+      </div>
+  <figcaption><b>Fig. 1. The three-bounce setup.</b> SLM A generates the input mode and carries the first phase mask, B carries the other two, and C turns the beam back into a Gaussian so that it couples into a single-mode fiber. The 808 nm beam path is drawn in red.</figcaption>
+</figure>
+<section class="sec"><h2>What I found</h2><div>
+  <h3>The published layouts did not fit</h3>
+  <p>Published configurations did not fit our equipment, so I modeled one that did and handled the layout, alignment, and polarization. I derived constraints on the grating period and the mask width that keep the diffraction orders separated across the three bounces.</p>
+  <h3>Three masks on one modulator cost too much resolution</h3>
+  <p>The experiment repeatedly failed to match my model’s predictions. Investigating the discrepancies revealed that, to fit three reflections onto one SLM, each mask had to shrink below the resolution it needed. I revised the scheme by moving one mask onto a second SLM that did not take part in light conversion. This let all three masks achieve the required resolution and made the alignment more robust.</p>
+</div></section>
+<figure class="full moves">
+  <div class="two"><div><h3>Before</h3><svg viewBox="0 0 480 180" role="img" aria-label="Before: SLM A shows the input mode and SLM B shows all three masks, each small."><rect x="2" y="30" width="200" height="112" class="slm"/><text x="2" y="18" class="t">SLM A</text><text x="2" y="166" class="u">makes the input beam</text><rect x="58" y="42.0" width="88" height="88" class="mask in"/><text x="102.0" y="92.0" text-anchor="middle" class="n">input</text><rect x="262" y="30" width="200" height="112" class="slm"/><text x="262" y="18" class="t">SLM B</text><text x="262" y="166" class="u">three masks, each small</text><rect x="269" y="58.0" width="56" height="56" class="mask "/><text x="297.0" y="92.0" text-anchor="middle" class="n">1</text><rect x="334" y="58.0" width="56" height="56" class="mask "/><text x="362.0" y="92.0" text-anchor="middle" class="n">2</text><rect x="399" y="58.0" width="56" height="56" class="mask "/><text x="427.0" y="92.0" text-anchor="middle" class="n">3</text></svg></div><div><h3>After</h3><svg viewBox="0 0 480 180" role="img" aria-label="After: SLM A shows the input mode and mask one, SLM B shows masks two and three, each larger."><rect x="2" y="30" width="200" height="112" class="slm"/><text x="2" y="18" class="t">SLM A</text><text x="2" y="166" class="u">input beam and first mask</text><rect x="9" y="42.0" width="88" height="88" class="mask in"/><text x="53.0" y="92.0" text-anchor="middle" class="n">input</text><rect x="107" y="42.0" width="88" height="88" class="mask "/><text x="151.0" y="92.0" text-anchor="middle" class="n">1</text><rect x="262" y="30" width="200" height="112" class="slm"/><text x="262" y="18" class="t">SLM B</text><text x="262" y="166" class="u">two masks, each larger</text><rect x="269" y="42.0" width="88" height="88" class="mask "/><text x="313.0" y="92.0" text-anchor="middle" class="n">2</text><rect x="367" y="42.0" width="88" height="88" class="mask "/><text x="411.0" y="92.0" text-anchor="middle" class="n">3</text></svg></div></div>
+  <figcaption><b>Fig. 2. Moving one mask.</b> Schematic, not to scale.</figcaption>
+</figure>
+<section class="sec"><h2>A second mismatch</h2><div>
+  <p>The beam also spread more between planes than the model allowed for. I proposed changing the mask-generating algorithm so that it tracks the real beam size at each plane, and we worked it out as a team. The spreading was solved by setting a magnification at each plane.</p>
+</div></section>
+<section class="sec"><h2>Limits and next</h2><div>
+  <p>By the end of the internship, the multi-bounce setup and the phase-mask design pipeline were operating. The output modes could not yet be told apart. The main open issue was jointly optimizing the free-space propagation distance and the beam waist, which are interdependent and strongly affect conversion quality.</p>
+</div></section>
+<figure class="mid out">
+  <div class="shot"><img src="assets/output.jpg" width="1400" height="650" alt="Camera screen showing three bright saturated spots side by side, surrounded by speckle."><span style="left:24.5%">m = 2</span><span style="left:47.5%">m = 1</span><span style="left:65.5%">m = 0</span></div>
+  <figcaption><b>Fig. 3. Where it stood in August.</b> The output on a camera. The diffraction orders are separated and the beam no longer spreads, but the converted mode in the first order is not yet discernible.</figcaption>
+</figure>
+<section class="sec"><h2>Details</h2><div>
+  <details><summary>Setup</summary><ul><li>Multi-bounce SLM: 1920 × 1080 pixels, 8 µm pitch</li><li>200 mm of free-space propagation between planes</li><li>Working grating period about 196 µm, mask width 490 pixels</li><li>Phase response calibrated by mapping 0–2π onto the SLM’s range of about 2.5π</li></ul></details>
+  <details><summary>Who did what</summary><p>Setup, geometry, and alignment were my work. The phase-mask-generation code was developed by a fellow intern. I contributed through joint study of the algorithms and discussions on how to implement them in the experiment.</p></details>
+  <details><summary>References</summary><p>Hiekkamäki et al., <i>Opt. Express</i> 27, 31456 (2019). Brandt et al., <i>Optica</i> 7, 98 (2020).</p></details>
+</div></section>
+</main>
+<footer><span>Seongmin Kim, Department of Applied Physics, Kyung Hee University</span><span><a href="index.html#research">All research</a></span></footer>
+</div>
+</body>
+</html>

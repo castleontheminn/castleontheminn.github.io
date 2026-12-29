@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Biaxial crystals for the mid-infrared | Seongmin Kim</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Phase matching in biaxial chalcogenide crystals for mid-infrared frequency conversion.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+<header class="top">
+  <a class="name" href="index.html">Seongmin Kim</a>
+  <nav aria-label="Main"><a href="index.html">Home</a><a href="index.html#research" aria-current="true">Research</a><a href="profile.html">Profile</a></nav>
+</header>
+<main id="main" class="study">
+<div class="lead">
+  <h1>Phase matching in biaxial crystals for mid-infrared frequency conversion</h1>
+  <p class="meta">September to October 2026. Manuscript on sum-frequency generation in preparation<br>NOPD Lab, Kyung Hee University. Advisor: Prof. Kwang Jo Lee</p>
+</div>
+<section class="sec"><h2>Question</h2><div>
+  <p class="big">Can mid-infrared light (6.5–13 µm) be upconverted into the telecom C-band with noncritical phase matching in biaxial chalcogenide crystals? If not, what is the best practical alternative?</p>
+  <p>Upconversion moves mid-infrared light to a wavelength where telecom detectors work. A pump and the mid-infrared signal add up to one photon near 1550 nm, provided the crystal phase-matches the three waves.</p>
+</div></section>
+<figure class="full">
+  <div class="scroller"><img src="assets/lever.png" width="1738" height="725" alt="Three plots of refractive index against pump weight. In Type I and Type IIa the generated wave lies on the line joining the two inputs. In Type IIb it lies above the line."></div>
+  <figcaption><b>Fig. 1. Phase matching is a weighted average.</b> The index of the generated wave (brick) must land on the line joining the two input waves, at the point set by the pump’s weight (open circle). In LiGaSe<sub>2</sub> this works for Types I and IIa. For Type IIb the generated wave misses the line even in the direction where it comes closest. Calculation for a 1940 nm pump.</figcaption>
+</figure>
+<section class="sec"><h2>What I found</h2><div>
+  <h3>One line tells which types can work</h3>
+  <p>Phase matching can be recast as a weighted average, <i>n</i><sub>3</sub> = <i>w</i><sub>1</sub><i>n</i><sub>1</sub> + <i>w</i><sub>2</sub><i>n</i><sub>2</sub> with <i>w<sub>j</sub></i> = <i>λ</i><sub>3</sub>/<i>λ<sub>j</sub></i>. It is possible only if <i>n</i><sub>3</sub> lies between the input indices, which turns feasibility into a one-line check.</p>
+  <h3>Noncritical phase matching is not available in this band</h3>
+  <p>The Type I and IIa loci never reach a principal axis, and Type IIb is impossible for <i>λ</i><sub>2</sub> ≳ 4.4 µm. The practical alternative is critical phase matching with a commercial 1940 nm pump, where group velocity decides which crystal to choose.</p>
+</div></section>
+<figure class="full">
+  <div class="scroller"><img src="assets/accept.png" width="1693" height="671" alt="Relative efficiency against upconverted wavelength for four crystals. Type I LiGaSe2 and Type IIa LiInS2 stay flat across the shaded C-band, while the other six cases are narrow peaks."></div>
+  <figcaption><b>Fig. 2. Matching the group velocities widens the acceptance.</b> Efficiency of a 10 mm crystal held at one angle, with the pump fixed at 1940 nm. LiGaSe<sub>2</sub> (Type I) and LiInS<sub>2</sub> (Type IIa) keep a bandwidth of about 48 nm. Thin lines are the other crystals of each type. Calculation.</figcaption>
+</figure>
+<section class="sec"><h2>Choosing a crystal</h2><div>
+  <p>For a fixed pump, broadband operation requires <i>n<sub>g</sub></i>(<i>λ</i><sub>3</sub>) = <i>n<sub>g</sub></i>(<i>λ</i><sub>2</sub>). LiGaSe<sub>2</sub> Type I and LiInS<sub>2</sub> Type IIa have their group-velocity-matching pumps at 1933 nm and 1939 nm, close to 1940 nm. LiGaSe<sub>2</sub> combines this with |<i>d</i><sub>eff</sub>|&nbsp;≈&nbsp;10.2&nbsp;pm/V.</p>
+</div></section>
+<section class="sec part" id="shg"><h2>Earlier step: second-harmonic generation</h2><div>
+  <p>I began by reproducing a published broadband second-harmonic analysis of the same four crystals (Kim et al., 2021). The phase-matching loci agreed. The effective nonlinearity did not: the angle <i>δ</i> that sets the polarization was not treated consistently.</p>
+  <p>With the corrected relation, the Type I maxima are 10–17% lower than reported and move 5–26 nm toward longer pump wavelengths. The Type II maxima are unchanged. The results are being reviewed with the original author.</p>
+</div></section>
+<figure class="full">
+  <div class="scroller"><img src="assets/deff.png" width="1685" height="699" alt="Effective nonlinearity against pump wavelength for four crystals, corrected and as published. In every crystal the corrected maximum is lower and at a longer wavelength."></div>
+  <figcaption><b>Fig. 3. The best operating point moves.</b> Effective nonlinearity along the broadband Type I locus of each crystal. Circles mark the maxima. Calculation.</figcaption>
+</figure>
+<section class="sec"><h2>Limits and next</h2><div>
+  <p>Everything on this page is calculation, based on published Sellmeier equations and nonlinear coefficients. None of these crystals has been tested in our lab yet.</p>
+  <p>Next is a broadband design that chooses the pump at the group-velocity-matching point, adds temperature tuning, and is tested experimentally.</p>
+</div></section>
+<section class="sec"><h2>Details</h2><div>
+  <details><summary>Method</summary><p>I solved the biaxial Fresnel equation over all propagation directions (<i>θ</i>, <i>φ</i>) and extracted the phase-matching loci by contouring. |<i>d</i><sub>eff</sub>| comes from the full <i>d</i> tensor using each wave’s own eigenpolarization with Miller scaling, and the acceptance from the exact Δ<i>k</i>(<i>λ</i>).</p></details>
+  <details><summary>Where noncritical phase matching does appear</summary><p>Only for Type IIb along the <i>y</i> axis, outside the target band.</p>
+    <div class="scroller"><table><thead><tr><th scope="col">Crystal</th><th scope="col">Pump (nm)</th><th scope="col">Signal (µm)</th></tr></thead><tbody><tr><th scope="row">LiInS<sub>2</sub></th><td>2388</td><td>4.4</td></tr><tr><th scope="row">LiInSe<sub>2</sub></th><td>2419</td><td>4.31</td></tr><tr><th scope="row">LiGaS<sub>2</sub></th><td>2256</td><td>4.96</td></tr><tr><th scope="row">LiGaSe<sub>2</sub></th><td>2159</td><td>5.49</td></tr></tbody></table></div></details>
+  <details><summary>Reference</summary><p>Kim et al., <i>Crystals</i> 11, 921 (2021).</p></details>
+</div></section>
+</main>
+<footer><span>Seongmin Kim, Department of Applied Physics, Kyung Hee University</span><span><a href="index.html#research">All research</a></span></footer>
+</div>
+</body>
+</html>
