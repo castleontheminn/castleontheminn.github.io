@@ -96,7 +96,7 @@
     <div class="row"><div>Sep – Oct 2026<br>NOPD Lab, Kyung Hee</div><div><h3><a href="biaxial.html">Mid-infrared sum-frequency upconversion into the telecom C-band</a></h3><p>Phase matching in LiInS<sub>2</sub>, LiInSe<sub>2</sub>, LiGaS<sub>2</sub> and LiGaSe<sub>2</sub>. Manuscript in preparation.</p></div></div>
     <div class="row"><div>Sep 2026<br>NOPD Lab, Kyung Hee</div><div><h3><a href="biaxial.html#shg">Broadband second-harmonic generation in biaxial crystals</a></h3><p>Reproduced a published phase-matching analysis and corrected how it treats the polarization angle that sets the effective nonlinearity.</p></div></div>
     <div class="row"><div>Jun – Aug 2026<br>KIST</div><div><h3><a href="mplc.html">Multi-plane light conversion with spatial light modulators</a></h3><p>Built and aligned a three-bounce setup at 808 nm. Advisor: Dr.&nbsp;Hyang-Tag&nbsp;Lim.</p></div></div>
-    <div class="row"><div>Feb – Apr 2026<br>NOPD Lab, Kyung Hee</div><div><h3>Quantum optics experiments with a BBO photon-pair source</h3><p>Heralded single photons in a Michelson interferometer: quantum eraser, Grangier–Roger–Aspect, Hanbury Brown–Twiss, and the Deutsch–Jozsa algorithm. Manuscript in preparation.</p></div></div>
+    <div class="row"><div>Feb – Apr 2026<br>NOPD Lab, Kyung Hee</div><div><h3>Quantum optics experiments with a BBO photon-pair source</h3><p>Heralded single photons in a Michelson interferometer: quantum eraser, Grangier–Roger–Aspect, Hanbury Brown–Twiss, and the Deutsch–Jozsa algorithm. Manuscript in preparation.</p><p>Slides: <a href="assets/slides/michelson-quantum-eraser.pdf">Michelson and quantum eraser</a>, <a href="assets/slides/grangier-roger-aspect.pdf">Grangier–Roger–Aspect</a>, <a href="assets/slides/hanbury-brown-twiss.pdf">Hanbury Brown–Twiss</a></p></div></div>
   </div>
 </section>
 </main>
@@ -107,8 +107,8 @@
 {
 const K=[
  ["Crystal angle",[0,1],"Turning the crystal sets the phase matching and the strength of the conversion together. The dispersion stays whatever the crystal gives."],
- ["Waveguide cross-section",[0,2,3,4],"The cross-section sets the dispersion, and with it the phase matching and the wavelength of the dispersive wave. Tight confinement also makes the Kerr effect strong enough to use."],
- ["Pulse energy",[3,4],"More energy strengthens the Kerr effect and compresses the pulse sooner, which feeds the dispersive wave. It is also the cost I want to bring down."],
+ ["Waveguide cross-section",[0,1,2,3,4],"The cross-section sets the dispersion, and with it the phase matching and the wavelength of the dispersive wave. Tight confinement also strengthens both the conversion and the Kerr effect."],
+ ["Pulse energy",[0,1,3,4],"More energy strengthens both the conversion and the Kerr effect, and compresses the pulse sooner, which feeds the dispersive wave. The Kerr phase also shifts the phase matching slightly. Energy is the cost I want to bring down."],
  ["Poling period",[0,1,3,4],"Poling flips the sign of the phase mismatch, so the cascaded term helps the Kerr effect. Past a certain period, little energy reaches the dispersive wave."]];
 const C=["Phase matching","Conversion strength","Dispersion","Kerr compression","Dispersive wave"];
 const $=i=>document.getElementById(i),b=$("board"),svg=b.querySelector("svg");
