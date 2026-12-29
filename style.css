@@ -57,14 +57,19 @@ figcaption b{color:var(--ink)}
 .board path.on{stroke:var(--terra);stroke-width:3}
 .board h3{font-size:14.5px;letter-spacing:0;font-weight:400;color:var(--soft);padding-bottom:10px}
 .board .left{grid-column:1}.board .right{grid-column:3}
-.board ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;justify-content:space-between;height:312px}
+.board ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;justify-content:space-between;height:330px}
 .left button{all:unset;box-sizing:border-box;cursor:pointer;display:block;width:100%;font:700 19px/1.2 var(--sans);padding:12px 14px 12px 0;color:var(--ink)}
 .left button:hover{color:var(--terra)}
 .left button[aria-pressed=true]{color:var(--terra)}
 .left button:focus-visible{outline:2px solid var(--terra);outline-offset:2px}
+.left .ahead button,.left .ahead button:hover,.left .ahead button[aria-pressed=true]{color:#8a683a}
+.board path.stub{stroke:url(#fade);stroke-dasharray:6 4}
+.board path.stub.on{stroke:url(#fade);stroke-width:2.2}
 .right li{font:19px/1.2 var(--sans);padding:10px 0 10px 16px;color:var(--soft);transition:color .2s}
 .right li.on{color:var(--ink);font-weight:700}
 .say{font-size:19px;line-height:1.5;margin:26px 0 0;min-height:4.6em;max-width:62ch}
+.under{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:0 64px;margin-top:30px;align-items:start}
+.under .say{margin:0}.under figcaption{margin:4px 0 0}
 
 /* story */
 .story{padding-top:104px}
@@ -182,6 +187,7 @@ thead th{font-weight:400;color:var(--soft);border-bottom:1px solid var(--ink);wh
   .board{grid-template-columns:minmax(0,118px) minmax(34px,1fr) minmax(0,128px)}
   .left button{font-size:15.5px;padding-right:8px}.right li{font-size:15.5px;padding-left:10px}
   .say{font-size:17.5px;min-height:7.6em}
+  .under{display:block;margin-top:24px}.under figcaption{margin-top:14px}
   .scroller{overflow-x:auto}.scroller img{min-width:680px}
   .row{grid-template-columns:minmax(0,1fr)}
   .course{columns:1}
